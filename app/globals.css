@@ -18,3 +18,25 @@
 @media(max-width:560px){.topbar{height:60px;padding:0 16px}.hero{padding:34px 18px 38px}.hero h1{font-size:32px}.hero p:last-child{font-size:15px}.workspace{padding:16px 10px}.export-group{display:grid;grid-template-columns:1fr 1fr}.btn{padding:0 10px}.btn.icon-btn{width:auto}.panels{gap:12px}.panel{height:540px}.panels.preview-only{height:660px}.panels.preview-only .document-preview{padding:36px 26px;font-size:14px}.preview-scroll{padding:10px}.document-preview{padding:32px 24px}.document-preview h1{font-size:25px}.help-strip{margin:0 10px 16px;grid-template-columns:1fr;padding:16px}.help-strip>div:last-of-type{grid-column:auto}footer{align-items:flex-start;flex-direction:column;padding:20px}.live-label{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media print{body{background:#fff}.topbar,.hero,.workspace-head,.editor-panel,.preview-panel>.panel-title,.help-strip,footer,.notice{display:none!important}.workspace{max-width:none;margin:0;padding:0}.panels{display:block;height:auto}.preview-panel{border:0;box-shadow:none}.preview-scroll{overflow:visible;padding:0;background:#fff}.document-preview{max-width:none;min-height:0;padding:0;box-shadow:none}@page{margin:18mm}}
+
+/* Application chrome: make the editor the focal point; keep document themes intact. */
+.hero { background: #202044; min-height: auto; padding-block: 28px; }
+.hero-decoration { display: none; }
+.eyebrow { margin-bottom: 8px; font-size: .8rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.hero h1 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); line-height: 1.18; letter-spacing: -.025em; text-wrap: balance; }
+.hero p:last-child { margin-top: 10px; font-size: 1rem; line-height: 1.5; }
+.topbar, .panel { box-shadow: none; }
+.btn:hover { transform: none; box-shadow: none; }
+.btn.secondary:hover, .btn.icon-btn:hover { background: #efefff; }
+.status-dot.live { box-shadow: none; }
+.editor-panel textarea { font-size: .9375rem; }
+.toolbar { height: auto; min-height: 52px; overflow-x: auto; }
+.toolbar button { flex: 0 0 40px; width: 40px; }
+.filename-field > div:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .hero { padding: 22px 18px; }
+  .hero h1 { font-size: 1.7rem; }
+  .filename-field input, .editor-panel textarea { font-size: 1rem; }
+  .toolbar button { min-height: 44px; }
+  .toolbar button { flex-basis: 44px; width: 44px; }
+}
