@@ -14,12 +14,12 @@
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {
-    "dompurify": "^3.4.12",
+    "dompurify": "3.5.2",
     "drizzle-orm": "0.45.2",
     "html2pdf.js": "^0.14.0",
     "lucide-react": "^1.28.0",
     "marked": "^18.0.7",
-    "next": "16.2.6",
+    "next": "16.5.3",
     "react": "19.2.6",
     "react-dom": "19.2.6"
   },
